@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="AUS2 hashing structure:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/AUS2_hashing_structure_jar</output-path>
+    <root id="archive" name="AUS2 hashing structure.jar">
+      <element id="module-output" name="AUS2 hashing structure" />
+    </root>
+  </artifact>
+</component>
